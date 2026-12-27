@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Shared family room model: anyone with the room code can read/write that room.
+    // Room listing is disallowed so codes remain private.
+    match /rooms/{roomCode} {
+      allow get, create, update: if roomCode.matches('^[A-Z0-9]{4,10}$');
+      allow list, delete: if false;
+    }
+  }
+}

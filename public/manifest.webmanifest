@@ -1,0 +1,18 @@
+{
+  "name": "PackNest — Shared Family Packing Lists",
+  "short_name": "PackNest",
+  "description": "Shared family packing lists with a master list, trip templates, toddler essentials, and offline support.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#C86446",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
