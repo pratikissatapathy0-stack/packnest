@@ -337,7 +337,7 @@ export default function App() {
       {/* Desktop Sidebar */}
       <aside className="sidebar">
         <div className="brand">
-          <img src="/icon.svg" alt="PackNest" className="brand-mark" />
+          <img src="./icon.svg" alt="PackNest" className="brand-mark" />
           <div className="brand-text">
             <span className="brand-name">PackNest</span>
             <span className="brand-sub">{roomData.familyName}</span>
@@ -472,7 +472,7 @@ export default function App() {
       <header className="mobile-header">
         <div style={{ display: 'flex', alignItems: 'center', gap: 9 }}>
           <img
-            src="/icon.svg"
+            src="./icon.svg"
             alt="PackNest"
             style={{ width: 30, height: 30, borderRadius: 9 }}
           />
